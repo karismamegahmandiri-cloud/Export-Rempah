@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Karisma Megah Mandiri - Supplier & Eksportir Rempah Indonesia | Semarang</title>
+    <meta name="description" content="PT Karisma Megah Mandiri Semarang - Supplier jahe, kunyit, kencur, laos dan rempah Indonesia berkualitas premium untuk kebutuhan lokal dan ekspor internasional.">
+    <meta name="keywords" content="Supplier Jahe Indonesia, Supplier Kunyit Indonesia, Supplier Kencur Indonesia, Eksportir Rempah Indonesia, Grosir Rempah Indonesia, Supplier Rempah Curah, Indonesian Spice Supplier, Indonesian Spice Exporter, Ginger Supplier Indonesia, Turmeric Exporter Indonesia, Galangal Supplier Indonesia, Wholesale Indonesian Spices, Bulk Ginger Exporter, Premium Turmeric Supplier">
+    <meta name="author" content="PT Karisma Megah Mandiri">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://karismamegahmandiri.com">
+    <meta property="og:title" content="PT Karisma Megah Mandiri - Premium Indonesian Spice Supplier & Exporter">
+    <meta property="og:description" content="Trusted Indonesian spice supplier and exporter based in Semarang. Premium ginger, turmeric, galangal, and more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://karismamegahmandiri.com">
+    <meta property="og:image" content="https://www.harianbatakpos.com/wp-content/uploads/2024/01/sejarah-rempah-indonesia-yang-dicari.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { 50:'#f0fdf4',100:'#dcfce7',200:'#bbf7d0',300:'#86efac',400:'#4ade80',500:'#22c55e',600:'#16a34a',700:'#15803d',800:'#166534',900:'#14532d' },
+                        spice: { 50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#f59e0b',600:'#d97706',700:'#b45309',800:'#92400e',900:'#78350f' },
+                        earth: { 50:'#faf8f5',100:'#f3efe8',200:'#e8e0d4',300:'#d4c8b5',400:'#b8a68a',500:'#9c8668',600:'#7d6b52',700:'#5e5040',800:'#40362e',900:'#28221c' }
+                    },
+                    fontFamily: { sans:['Inter','sans-serif'], serif:['Playfair Display','serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif}
+        .font-serif{font-family:'Playfair Display',serif}
+        .reveal{opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.16,1,.3,1)}
+        .reveal.active{opacity:1;transform:translateY(0)}
+        .reveal-left{opacity:0;transform:translateX(-40px);transition:all .8s cubic-bezier(.16,1,.3,1)}
+        .reveal-left.active{opacity:1;transform:translateX(0)}
+        .reveal-right{opacity:0;transform:translateX(40px);transition:all .8s cubic-bezier(.16,1,.3,1)}
+        .reveal-right.active{opacity:1;transform:translateX(0)}
+        @keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
+        @keyframes slideUp{0%{opacity:0;transform:translateY(20px)}100%{opacity:1;transform:translateY(0)}}
+        @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+        @keyframes pulse-glow{0%,100%{box-shadow:0 0 5px rgba(34,197,94,.4)}50%{box-shadow:0 0 20px rgba(34,197,94,.8)}}
+        .animate-fade{animation:fadeIn 1s ease-out forwards}
+        .animate-slide{animation:slideUp .8s cubic-bezier(.16,1,.3,1) forwards}
+        .animate-float{animation:float 4s ease-in-out infinite}
+        .hero-gradient{background:linear-gradient(135deg,#14532d 0%,#166534 30%,#1a3a2a 60%,#28221c 100%)}
+        .hero-overlay{background:linear-gradient(to top,rgba(20,83,45,.95) 0%,rgba(22,101,52,.6) 40%,rgba(22,101,52,.3) 100%)}
+        .glass{background:rgba(255,255,255,.08);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12)}
+        .card-hover{transition:all .4s cubic-bezier(.16,1,.3,1)}
+        .card-hover:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(0,0,0,.12)}
+        .product-card{transition:all .4s cubic-bezier(.16,1,.3,1)}
+        .product-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 40px rgba(0,0,0,.1)}
+        .product-card:hover .product-img{transform:scale(1.08)}
+        .product-img{transition:transform .6s cubic-bezier(.16,1,.3,1);object-fit:cover}
+        .nav-link{position:relative}
+        .nav-link::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;background:linear-gradient(to right,#22c55e,#f59e0b);transition:width .3s ease}
+        .nav-link:hover::after{width:100%}
+        .btn-primary{background:linear-gradient(135deg,#16a34a,#15803d);transition:all .3s ease;position:relative;overflow:hidden}
+        .btn-primary::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transition:left .5s ease}
+        .btn-primary:hover::before{left:100%}
+        .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(22,163,74,.4)}
+        .btn-secondary{border:2px solid rgba(255,255,255,.5);transition:all .3s ease}
+        .btn-secondary:hover{background:rgba(255,255,255,.15);border-color:#fff;transform:translateY(-2px)}
+        .btn-outline-green{border:2px solid #16a34a;color:#16a34a;transition:all .3s ease}
+        .btn-outline-green:hover{background:#16a34a;color:#fff;transform:translateY(-2px);box-shadow:0 8px 25px rgba(22,163,74,.3)}
+        .stock-available{background:#dcfce7;color:#166534}
+        .stock-limited{background:#fef3c7;color:#92400e}
+        .stock-out{background:#fee2e2;color:#991b1b}
+        .section-divider{width:60px;height:3px;background:linear-gradient(to right,#22c55e,#f59e0b);border-radius:2px}
+        .counter{font-variant-numeric:tabular-nums}
+        ::-webkit-scrollbar{width:8px}
+        ::-webkit-scrollbar-track{background:#f1f1f1}
+        ::-webkit-scrollbar-thumb{background:#b8a68a;border-radius:4px}
+        ::-webkit-scrollbar-thumb:hover{background:#9c8668}
+        .mobile-menu{transform:translateX(100%);transition:transform .4s cubic-bezier(.16,1,.3,1)}
+        .mobile-menu.open{transform:translateX(0)}
+        .modal-overlay{opacity:0;pointer-events:none;transition:opacity .3s ease}
+        .modal-overlay.open{opacity:1;pointer-events:auto}
+        .modal-content{transform:scale(.9) translateY(20px);transition:transform .4s cubic-bezier(.16,1,.3,1)}
+        .modal-overlay.open .modal-content{transform:scale(1) translateY(0)}
+        .toast{transform:translateY(100px);opacity:0;transition:all .4s cubic-bezier(.16,1,.3,1)}
+        .toast.show{transform:translateY(0);opacity:1}
+        .gallery-item{overflow:hidden;border-radius:1rem}
+        .gallery-item img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+        .gallery-item:hover img{transform:scale(1.1)}
+        .quality-card{counter-increment:quality}
+        .quality-card::before{content:counter(quality,decimal-leading-zero);position:absolute;top:-10px;right:20px;font-size:5rem;font-weight:800;line-height:1;color:rgba(34,197,94,.06);font-family:'Playfair Display',serif}
+        .quality-list{counter-reset:quality}
+        .pattern-dots{background-image:radial-gradient(rgba(34,197,94,.1) 1px,transparent 1px);background-size:20px 20px}
+        .latin-name{font-style:italic;color:#9c8668;font-size:10px;line-height:1.3}
+    </style>
+</head>
+<body class="bg-earth-50 text-earth-900 antialiased overflow-x-hidden">
+
+    <!-- ========== HEADER ========== -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 lg:h-20">
+                <a href="#beranda" class="flex items-center gap-2 lg:gap-3 group">
+                    <div class="w-9 h-9 lg:w-11 lg:h-11 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-lg group-hover:shadow-brand-500/40 transition-shadow">
+                        <iconify-icon icon="lucide:leaf" class="text-white text-lg lg:text-xl"></iconify-icon>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-sm lg:text-base font-bold tracking-tight text-white">KARISMA</span>
+                        <span class="block text-[9px] lg:text-[10px] font-medium tracking-[0.15em] text-white/60 uppercase">Megah Mandiri</span>
+                    </div>
+                </a>
+                <nav class="hidden xl:flex items-center gap-1">
+                    <a href="#beranda" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-home" data-en="nav-home">Beranda</a>
+                    <a href="#tentang" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-about" data-en="nav-about">Tentang Kami</a>
+                    <a href="#produk" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-products" data-en="nav-products">Produk</a>
+                    <a href="#ekspor" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-export" data-en="nav-export">Layanan Ekspor</a>
+                    <a href="#kualitas" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-quality" data-en="nav-quality">Kontrol Kualitas</a>
+                    <a href="#sertifikasi" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-cert" data-en="nav-cert">Sertifikasi</a>
+                    <a href="#galeri" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-gallery" data-en="nav-gallery">Galeri</a>
+                    <a href="#blog" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-blog" data-en="nav-blog">Blog</a>
+                    <a href="#kontak" class="nav-link px-3 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors" data-id="nav-contact" data-en="nav-contact">Kontak</a>
+                </nav>
+                <div class="flex items-center gap-2 lg:gap-3">
+                    <button id="langToggle" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full glass text-white text-xs font-semibold hover:bg-white/15 transition-all" title="Switch Language">
+                        <iconify-icon icon="lucide:globe" class="text-sm"></iconify-icon>
+                        <span id="langLabel">EN</span>
+                    </button>
+                    <button onclick="openQuotationModal()" class="hidden lg:flex btn-primary text-white text-xs font-bold tracking-wider uppercase px-5 py-2.5 rounded-full items-center gap-2">
+                        <iconify-icon icon="lucide:file-text" class="text-sm"></iconify-icon>
+                        <span data-id="nav-quotation" data-en="nav-quotation">Minta Penawaran</span>
+                    </button>
+                    <button id="menuToggle" class="xl:hidden w-10 h-10 rounded-lg glass flex items-center justify-center text-white hover:bg-white/15 transition-all">
+                        <iconify-icon icon="lucide:menu" class="text-xl"></iconify-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 max-w-[85vw] h-screen bg-earth-900/98 backdrop-blur-xl z-50 overflow-y-auto">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-8">
+                    <span class="text-white font-bold text-lg" data-id="mobile-menu-title" data-en="mobile-menu-title">Menu</span>
+                    <button id="menuClose" class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-all"><iconify-icon icon="lucide:x" class="text-xl"></iconify-icon></button>
+                </div>
+                <nav class="flex flex-col gap-1">
+                    <a href="#beranda" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-home" data-en="nav-home">Beranda</a>
+                    <a href="#tentang" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-about" data-en="nav-about">Tentang Kami</a>
+                    <a href="#produk" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-products" data-en="nav-products">Produk</a>
+                    <a href="#ekspor" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-export" data-en="nav-export">Layanan Ekspor</a>
+                    <a href="#kualitas" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-quality" data-en="nav-quality">Kontrol Kualitas</a>
+                    <a href="#sertifikasi" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-cert" data-en="nav-cert">Sertifikasi</a>
+                    <a href="#galeri" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-gallery" data-en="nav-gallery">Galeri</a>
+                    <a href="#blog" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-blog" data-en="nav-blog">Blog</a>
+                    <a href="#kontak" class="mobile-nav-link px-4 py-3 rounded-xl text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium" data-id="nav-contact" data-en="nav-contact">Kontak</a>
+                </nav>
+                <div class="mt-8">
+                    <button onclick="openQuotationModal();closeMobileMenu();" class="w-full btn-primary text-white text-sm font-bold tracking-wider uppercase px-6 py-3.5 rounded-xl flex items-center justify-center gap-2">
+                        <iconify-icon icon="lucide:file-text"></iconify-icon>
+                        <span data-id="nav-quotation" data-en="nav-quotation">Minta Penawaran</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobileOverlay" class="fixed inset-0 bg-black/50 z-40 hidden" onclick="closeMobileMenu()"></div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section id="beranda" class="relative min-h-screen flex items-center hero-gradient overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://www.harianbatakpos.com/wp-content/uploads/2024/01/sejarah-rempah-indonesia-yang-dicari.jpg" alt="Rempah Rempah Indonesia" class="w-full h-full object-cover opacity-30">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-brand-500/10 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-spice-500/10 rounded-full blur-3xl animate-float" style="animation-delay:2s"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-0 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div>
+                    <div class="animate-fade" style="animation-delay:.2s;opacity:0">
+                        <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-brand-300 text-xs font-semibold tracking-wider uppercase mb-6">
+                            <iconify-icon icon="lucide:award" class="text-sm"></iconify-icon>
+                            <span data-id="hero-badge" data-en="hero-badge">Premium Spice Supplier · Semarang</span>
+                        </span>
+                    </div>
+                    <h1 class="animate-slide text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-[1.05] tracking-tight mb-6" style="animation-delay:.4s;opacity:0">
+                        <span data-id="hero-title" data-en="hero-title">Supplier dan Eksportir Rempah Indonesia Terpercaya</span>
+                    </h1>
+                    <p class="animate-slide text-base lg:text-lg text-white/60 leading-relaxed mb-10 max-w-xl" style="animation-delay:.6s;opacity:0">
+                        <span data-id="hero-subtitle" data-en="hero-subtitle">PT Karisma Megah Mandiri menyediakan jahe, kunyit, kencur, laos, dan berbagai rempah berkualitas premium untuk kebutuhan industri lokal maupun pasar ekspor internasional.</span>
+                    </p>
+                    <div class="animate-slide flex flex-wrap gap-3 mb-12" style="animation-delay:.8s;opacity:0">
+                        <a href="#produk" class="btn-primary text-white text-sm font-bold tracking-wider uppercase px-7 py-3.5 rounded-full inline-flex items-center gap-2">
+                            <iconify-icon icon="lucide:package"></iconify-icon>
+                            <span data-id="hero-cta1" data-en="hero-cta1">Lihat Produk</span>
+                        </a>
+                        <button onclick="openQuotationModal()" class="btn-secondary text-white text-sm font-bold tracking-wider uppercase px-7 py-3.5 rounded-full inline-flex items-center gap-2">
+                            <iconify-icon icon="lucide:file-text"></iconify-icon>
+                            <span data-id="hero-cta2" data-en="hero-cta2">Minta Penawaran</span>
+                        </button>
+                        <a href="#kontak" class="btn-secondary text-white text-sm font-bold tracking-wider uppercase px-7 py-3.5 rounded-full inline-flex items-center gap-2">
+                            <iconify-icon icon="lucide:phone"></iconify-icon>
+                            <span data-id="hero-cta3" data-en="hero-cta3">Hubungi Kami</span>
+                        </a>
+                    </div>
+                    <div class="animate-slide grid grid-cols-3 gap-6" style="animation-delay:1s;opacity:0">
+                        <div><div class="text-2xl lg:text-3xl font-bold text-white counter" data-target="16">0</div><div class="text-xs text-white/50 mt-1" data-id="hero-stat1" data-en="hero-stat1">Jenis Produk</div></div>
+                        <div><div class="text-2xl lg:text-3xl font-bold text-white counter" data-target="25">0</div><div class="text-xs text-white/50 mt-1" data-id="hero-stat2" data-en="hero-stat2">Negara Tujuan</div></div>
+                        <div><div class="text-2xl lg:text-3xl font-bold text-white counter" data-target="500">0</div><div class="text-xs text-white/50 mt-1" data-id="hero-stat3" data-en="hero-stat3">Ton/Tahun</div></div>
+                    </div>
+                </div>
+                <div class="hidden lg:block animate-slide" style="animation-delay:.6s;opacity:0">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-br from-brand-500/20 to-spice-500/20 rounded-3xl blur-2xl"></div>
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10">
+                            <img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1634025439/01gd86hawm6n5w363w6vmqxfan.jpg" alt="Produk Rempah KMM" class="w-full h-[500px] xl:h-[580px] object-cover">
+                            <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-8">
+                                <div class="glass rounded-xl px-5 py-3 inline-flex items-center gap-3">
+                                    <div class="w-3 h-3 rounded-full bg-brand-400" style="animation:pulse-glow 2s infinite"></div>
+                                    <span class="text-white text-sm font-medium" data-id="hero-badge2" data-en="hero-badge2">Siap Kirim ke Seluruh Dunia</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce"><iconify-icon icon="lucide:chevrons-down" class="text-white/30 text-2xl"></iconify-icon></div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="tentang" class="py-20 lg:py-32 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-50 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-72 h-72 bg-spice-50 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="reveal-left">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-24 h-24 border-2 border-brand-200 rounded-2xl"></div>
+                        <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-spice-100 rounded-2xl"></div>
+                        <div class="relative rounded-2xl overflow-hidden shadow-xl">
+                            <img src="https://static.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/p1/1052/2024/11/04/20230304_124535-3387525927.jpg" alt="Gudang Rempah PT Karisma Megah Mandiri" class="w-full h-[400px] lg:h-[500px] object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 lg:right-8 bg-white rounded-2xl shadow-xl p-5 border border-earth-100">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl bg-brand-100 flex items-center justify-center"><iconify-icon icon="lucide:map-pin" class="text-brand-600 text-xl"></iconify-icon></div>
+                                <div><div class="text-sm font-bold text-earth-900">Semarang</div><div class="text-xs text-earth-500" data-id="about-loc-sub" data-en="about-loc-sub">Kawasan Industri Candi</div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal-right">
+                    <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="about-label" data-en="about-label">Tentang Kami</span>
+                    <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-6 leading-tight" data-id="about-title" data-en="about-title">PT Karisma Megah Mandiri</h2>
+                    <div class="section-divider mb-6"></div>
+                    <p class="text-earth-600 leading-relaxed mb-6" data-id="about-desc1" data-en="about-desc1">PT Karisma Megah Mandiri adalah perusahaan pemasok dan eksportir rempah-rempah Indonesia yang berkomitmen menghadirkan produk pertanian berkualitas tinggi dengan standar internasional. Berbasis di Semarang, Jawa Tengah, kami memiliki akses strategis ke pusat-pusat produksi rempah terbaik di Indonesia.</p>
+                    <p class="text-earth-600 leading-relaxed mb-8" data-id="about-desc2" data-en="about-desc2">Kami bekerja sama dengan petani dan kelompok tani dari berbagai wilayah Indonesia untuk memastikan kualitas produk, pasokan berkelanjutan, dan harga yang kompetitif.</p>
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="bg-brand-50 rounded-2xl p-5 border border-brand-100">
+                            <div class="flex items-center gap-2 mb-3"><iconify-icon icon="lucide:eye" class="text-brand-600"></iconify-icon><span class="font-bold text-sm text-brand-800" data-id="about-vision" data-en="about-vision">Visi</span></div>
+                            <p class="text-sm text-brand-700 leading-relaxed" data-id="about-vision-text" data-en="about-vision-text">Menjadi perusahaan supplier rempah-rempah Indonesia yang terpercaya dan berdaya saing global.</p>
+                        </div>
+                        <div class="bg-spice-50 rounded-2xl p-5 border border-spice-100">
+                            <div class="flex items-center gap-2 mb-3"><iconify-icon icon="lucide:target" class="text-spice-600"></iconify-icon><span class="font-bold text-sm text-spice-800" data-id="about-mission" data-en="about-mission">Misi</span></div>
+                            <ul class="text-sm text-spice-700 space-y-1.5">
+                                <li data-id="about-m1" data-en="about-m1">• Menyediakan produk berkualitas ekspor</li>
+                                <li data-id="about-m2" data-en="about-m2">• Mendukung petani Indonesia</li>
+                                <li data-id="about-m3" data-en="about-m3">• Menjaga konsistensi pasokan</li>
+                                <li data-id="about-m4" data-en="about-m4">• Membangun jaringan perdagangan internasional</li>
+                                <li data-id="about-m5" data-en="about-m5">• Memberikan pelayanan profesional</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS ========== -->
+    <section id="produk" class="py-20 lg:py-32 bg-earth-50 pattern-dots relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="prod-label" data-en="prod-label">Produk Kami</span>
+                <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-4" data-id="prod-title" data-en="prod-title">Produk Utama</h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-earth-500 max-w-2xl mx-auto" data-id="prod-subtitle" data-en="prod-subtitle">Rempah-rempah Indonesia berkualitas premium, dipilih langsung dari petani terbaik dengan standar pengolahan ekspor.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 mb-12 reveal" style="transition-delay:.1s">
+                <button class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="all" data-id="filter-all" data-en="filter-all">Semua</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="ginger" data-id="filter-ginger" data-en="filter-ginger">Jahe & Temulawak</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="turmeric" data-id="filter-turmeric" data-en="filter-turmeric">Kunyit & Kencur</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="spice" data-id="filter-spice" data-en="filter-spice">Rempah & Bumbu</button>
+                <button class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="leaf" data-id="filter-leaf" data-en="filter-leaf">Daun Kering</button>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCT MODAL ========== -->
+    <div id="productModal" class="modal-overlay fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="modal-content bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="relative">
+                <img id="modalImg" src="" alt="" class="w-full h-56 object-cover rounded-t-3xl">
+                <button onclick="closeProductModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center text-white hover:bg-black/60 transition-all"><iconify-icon icon="lucide:x" class="text-lg"></iconify-icon></button>
+                <div id="modalStock" class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold"></div>
+            </div>
+            <div class="p-6 lg:p-8">
+                <h3 id="modalTitle" class="font-serif text-2xl lg:text-3xl font-bold text-earth-900 mb-1"></h3>
+                <p id="modalLatin" class="latin-name text-sm mb-1"></p>
+                <p id="modalTitleEn" class="text-earth-400 text-sm mb-6"></p>
+                <p id="modalDesc" class="text-earth-600 leading-relaxed mb-8"></p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-earth-50 rounded-xl p-4"><div class="text-xs text-earth-400 font-medium mb-1" data-id="detail-origin" data-en="detail-origin">Asal Produk</div><div id="modalOrigin" class="text-sm font-semibold text-earth-800"></div></div>
+                    <div class="bg-earth-50 rounded-xl p-4"><div class="text-xs text-earth-400 font-medium mb-1" data-id="detail-grade" data-en="detail-grade">Grade</div><div id="modalGrade" class="text-sm font-semibold text-earth-800"></div></div>
+                    <div class="bg-earth-50 rounded-xl p-4"><div class="text-xs text-earth-400 font-medium mb-1" data-id="detail-moisture" data-en="detail-moisture">Kadar Air</div><div id="modalMoisture" class="text-sm font-semibold text-earth-800"></div></div>
+                    <div class="bg-earth-50 rounded-xl p-4"><div class="text-xs text-earth-400 font-medium mb-1" data-id="detail-packaging" data-en="detail-packaging">Kemasan</div><div id="modalPackaging" class="text-sm font-semibold text-earth-800"></div></div>
+                    <div class="bg-earth-50 rounded-xl p-4"><div class="text-xs text-earth-400 font-medium mb-1" data-id="detail-moq" data-en="detail-moq">Minimum Pemesanan</div><div id="modalMOQ" class="text-sm font-semibold text-earth-800"></div></div>
+                    <div class="bg-earth-50 rounded-xl p-4"><div class="text-xs text-earth-400 font-medium mb-1" data-id="detail-stock" data-en="detail-stock">Ketersediaan Stok</div><div id="modalStockText" class="text-sm font-semibold"></div></div>
+                </div>
+                <div class="mt-6 p-4 bg-brand-50 rounded-xl border border-brand-100">
+                    <div class="text-xs text-brand-600 font-medium mb-1" data-id="detail-price-note" data-en="detail-price-note">Catatan Harga</div>
+                    <div class="text-sm text-brand-800" data-id="detail-price-text" data-en="detail-price-text">Harga bersifat negotiable berdasarkan volume dan tujuan pengiriman. Hubungi kami untuk penawaran terbaik.</div>
+                </div>
+                <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                    <button onclick="closeProductModal();openQuotationModal();" class="flex-1 btn-primary text-white text-sm font-bold tracking-wider uppercase px-6 py-3.5 rounded-xl flex items-center justify-center gap-2">
+                        <iconify-icon icon="lucide:file-text"></iconify-icon>
+                        <span data-id="hero-cta2" data-en="hero-cta2">Minta Penawaran</span>
+                    </button>
+                    <a href="https://wa.me/628112745007" target="_blank" class="flex-1 btn-outline-green text-sm font-bold tracking-wider uppercase px-6 py-3.5 rounded-xl flex items-center justify-center gap-2">
+                        <iconify-icon icon="lucide:message-circle"></iconify-icon>WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== EXPORT ========== -->
+    <section id="ekspor" class="py-20 lg:py-32 bg-earth-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10"><img src="https://images.bisnis.com/posts/2025/03/26/1864748/bio-kontainer-2.jpg" alt="" class="w-full h-full object-cover"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-brand-500/50 to-transparent"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+                <div class="reveal-left">
+                    <span class="text-brand-400 text-xs font-bold tracking-[0.2em] uppercase" data-id="export-label" data-en="export-label">Layanan Ekspor</span>
+                    <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-white mt-3 mb-6 leading-tight" data-id="export-title" data-en="export-title">Pengiriman Internasional</h2>
+                    <div class="section-divider mb-6"></div>
+                    <p class="text-white/50 leading-relaxed mb-10" data-id="export-desc" data-en="export-desc">Kami melayani pengiriman internasional dengan berbagai skema perdagangan yang fleksibel sesuai kebutuhan buyer.</p>
+                    <div class="grid grid-cols-2 gap-4 mb-10">
+                        <div class="glass rounded-2xl p-5 text-center card-hover cursor-default"><div class="text-2xl font-bold text-brand-400 mb-1">FOB</div><div class="text-xs text-white/40">Free On Board</div></div>
+                        <div class="glass rounded-2xl p-5 text-center card-hover cursor-default"><div class="text-2xl font-bold text-brand-400 mb-1">CIF</div><div class="text-xs text-white/40">Cost, Insurance, Freight</div></div>
+                        <div class="glass rounded-2xl p-5 text-center card-hover cursor-default"><div class="text-2xl font-bold text-brand-400 mb-1">CNF</div><div class="text-xs text-white/40">Cost & Freight</div></div>
+                        <div class="glass rounded-2xl p-5 text-center card-hover cursor-default"><div class="text-2xl font-bold text-brand-400 mb-1">EXW</div><div class="text-xs text-white/40">Ex Works</div></div>
+                    </div>
+                    <button onclick="openQuotationModal()" class="btn-primary text-white text-sm font-bold tracking-wider uppercase px-7 py-3.5 rounded-full inline-flex items-center gap-2"><iconify-icon icon="lucide:send"></iconify-icon><span data-id="export-cta" data-en="export-cta">Minta Penawaran Ekspor</span></button>
+                </div>
+                <div class="reveal-right">
+                    <h3 class="text-lg font-bold text-white mb-6 flex items-center gap-2"><iconify-icon icon="lucide:file-check" class="text-brand-400"></iconify-icon><span data-id="export-docs-title" data-en="export-docs-title">Dokumen Ekspor</span></h3>
+                    <div class="space-y-3">
+                        <div class="glass rounded-xl px-5 py-4 flex items-center gap-4 card-hover"><div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:file-badge" class="text-brand-400"></iconify-icon></div><div class="text-sm font-semibold text-white">Certificate of Origin (COO)</div></div>
+                        <div class="glass rounded-xl px-5 py-4 flex items-center gap-4 card-hover"><div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:shield-check" class="text-brand-400"></iconify-icon></div><div class="text-sm font-semibold text-white" data-id="doc-phyto" data-en="doc-phyto">Sertifikat Fitosanitari</div></div>
+                        <div class="glass rounded-xl px-5 py-4 flex items-center gap-4 card-hover"><div class="w-10 h-10 rounded-lg bg-brand-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:bug" class="text-brand-400"></iconify-icon></div><div class="text-sm font-semibold text-white" data-id="doc-fumi" data-en="doc-fumi">Sertifikat Fumigasi</div></div>
+                        <div class="glass rounded-xl px-5 py-4 flex items-center gap-4 card-hover"><div class="w-10 h-10 rounded-lg bg-spice-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:list" class="text-spice-400"></iconify-icon></div><div class="text-sm font-semibold text-white">Packing List</div></div>
+                        <div class="glass rounded-xl px-5 py-4 flex items-center gap-4 card-hover"><div class="w-10 h-10 rounded-lg bg-spice-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:receipt" class="text-spice-400"></iconify-icon></div><div class="text-sm font-semibold text-white">Commercial Invoice</div></div>
+                        <div class="glass rounded-xl px-5 py-4 flex items-center gap-4 card-hover"><div class="w-10 h-10 rounded-lg bg-spice-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:ship" class="text-spice-400"></iconify-icon></div><div class="text-sm font-semibold text-white">Bill of Lading</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== QUALITY ========== -->
+    <section id="kualitas" class="py-20 lg:py-32 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="qc-label" data-en="qc-label">Kontrol Kualitas</span>
+                <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-4" data-id="qc-title" data-en="qc-title">Standar Kualitas Ketat</h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-earth-500 max-w-2xl mx-auto" data-id="qc-subtitle" data-en="qc-subtitle">Setiap produk melewati proses kontrol kualitas yang ketat untuk memastikan hanya produk terbaik yang sampai ke tangan pelanggan.</p>
+            </div>
+            <div class="quality-list grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="quality-card relative bg-earth-50 rounded-2xl p-7 border border-earth-100 card-hover reveal" style="transition-delay:.05s"><div class="w-14 h-14 rounded-2xl bg-brand-100 flex items-center justify-center mb-5"><iconify-icon icon="lucide:microscope" class="text-brand-600 text-2xl"></iconify-icon></div><h3 class="text-lg font-bold text-earth-900 mb-2" data-id="qc-1-title" data-en="qc-1-title">Pemeriksaan Laboratorium</h3><p class="text-sm text-earth-500 leading-relaxed" data-id="qc-1-desc" data-en="qc-1-desc">Pengujian kadar air, kadar abu, dan kontaminan mikroba di laboratorium terakreditasi.</p></div>
+                <div class="quality-card relative bg-earth-50 rounded-2xl p-7 border border-earth-100 card-hover reveal" style="transition-delay:.1s"><div class="w-14 h-14 rounded-2xl bg-spice-100 flex items-center justify-center mb-5"><iconify-icon icon="lucide:scan-eye" class="text-spice-600 text-2xl"></iconify-icon></div><h3 class="text-lg font-bold text-earth-900 mb-2" data-id="qc-2-title" data-en="qc-2-title">Sorting & Grading</h3><p class="text-sm text-earth-500 leading-relaxed" data-id="qc-2-desc" data-en="qc-2-desc">Pemilihan dan pengklasifikasian produk berdasarkan ukuran, warna, dan kualitas.</p></div>
+                <div class="quality-card relative bg-earth-50 rounded-2xl p-7 border border-earth-100 card-hover reveal" style="transition-delay:.15s"><div class="w-14 h-14 rounded-2xl bg-brand-100 flex items-center justify-center mb-5"><iconify-icon icon="lucide:thermometer" class="text-brand-600 text-2xl"></iconify-icon></div><h3 class="text-lg font-bold text-earth-900 mb-2" data-id="qc-3-title" data-en="qc-3-title">Pengeringan Terkontrol</h3><p class="text-sm text-earth-500 leading-relaxed" data-id="qc-3-desc" data-en="qc-3-desc">Proses pengeringan dengan suhu terkontrol untuk menjaga kandungan minyak atsiri.</p></div>
+                <div class="quality-card relative bg-earth-50 rounded-2xl p-7 border border-earth-100 card-hover reveal" style="transition-delay:.2s"><div class="w-14 h-14 rounded-2xl bg-spice-100 flex items-center justify-center mb-5"><iconify-icon icon="lucide:package-check" class="text-spice-600 text-2xl"></iconify-icon></div><h3 class="text-lg font-bold text-earth-900 mb-2" data-id="qc-4-title" data-en="qc-4-title">Pengemasan Higienis</h3><p class="text-sm text-earth-500 leading-relaxed" data-id="qc-4-desc" data-en="qc-4-desc">Kemasan food-grade yang aman dan sesuai standar ekspor internasional.</p></div>
+                <div class="quality-card relative bg-earth-50 rounded-2xl p-7 border border-earth-100 card-hover reveal" style="transition-delay:.25s"><div class="w-14 h-14 rounded-2xl bg-brand-100 flex items-center justify-center mb-5"><iconify-icon icon="lucide:trace" class="text-brand-600 text-2xl"></iconify-icon></div><h3 class="text-lg font-bold text-earth-900 mb-2" data-id="qc-5-title" data-en="qc-5-title">Traceability</h3><p class="text-sm text-earth-500 leading-relaxed" data-id="qc-5-desc" data-en="qc-5-desc">Sistem pelacakan dari hulu ke hilir untuk menjamin asal-usul produk.</p></div>
+                <div class="quality-card relative bg-earth-50 rounded-2xl p-7 border border-earth-100 card-hover reveal" style="transition-delay:.3s"><div class="w-14 h-14 rounded-2xl bg-spice-100 flex items-center justify-center mb-5"><iconify-icon icon="lucide:clipboard-check" class="text-spice-600 text-2xl"></iconify-icon></div><h3 class="text-lg font-bold text-earth-900 mb-2" data-id="qc-6-title" data-en="qc-6-title">Inspeksi Pre-Shipment</h3><p class="text-sm text-earth-500 leading-relaxed" data-id="qc-6-desc" data-en="qc-6-desc">Pemeriksaan akhir sebelum pengiriman untuk memastikan kesesuaian pesanan.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="sertifikasi" class="py-20 lg:py-32 bg-gradient-to-b from-earth-50 to-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="cert-label" data-en="cert-label">Sertifikasi</span>
+                <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-4" data-id="cert-title" data-en="cert-title">Sertifikat & Standar</h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-earth-500 max-w-2xl mx-auto" data-id="cert-subtitle" data-en="cert-subtitle">Produk kami tersertifikasi dan memenuhi standar nasional maupun internasional untuk menjamin keamanan dan kualitas.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="reveal bg-white rounded-2xl p-6 text-center border border-earth-100 card-hover shadow-sm" style="transition-delay:.05s"><div class="w-16 h-16 mx-auto rounded-2xl bg-brand-50 flex items-center justify-center mb-4"><iconify-icon icon="lucide:shield-check" class="text-brand-600 text-3xl"></iconify-icon></div><div class="font-bold text-sm text-earth-900">HACCP</div><div class="text-xs text-earth-400 mt-1">Hazard Analysis</div></div>
+                <div class="reveal bg-white rounded-2xl p-6 text-center border border-earth-100 card-hover shadow-sm" style="transition-delay:.1s"><div class="w-16 h-16 mx-auto rounded-2xl bg-spice-50 flex items-center justify-center mb-4"><iconify-icon icon="lucide:leaf" class="text-spice-600 text-3xl"></iconify-icon></div><div class="font-bold text-sm text-earth-900">Organik</div><div class="text-xs text-earth-400 mt-1" data-id="cert-organic-sub" data-en="cert-organic-sub">Sertifikasi Organik</div></div>
+                <div class="reveal bg-white rounded-2xl p-6 text-center border border-earth-100 card-hover shadow-sm" style="transition-delay:.15s"><div class="w-16 h-16 mx-auto rounded-2xl bg-brand-50 flex items-center justify-center mb-4"><iconify-icon icon="lucide:badge-check" class="text-brand-600 text-3xl"></iconify-icon></div><div class="font-bold text-sm text-earth-900">ISO 22000</div><div class="text-xs text-earth-400 mt-1">Food Safety</div></div>
+                <div class="reveal bg-white rounded-2xl p-6 text-center border border-earth-100 card-hover shadow-sm" style="transition-delay:.2s"><div class="w-16 h-16 mx-auto rounded-2xl bg-spice-50 flex items-center justify-center mb-4"><iconify-icon icon="lucide:file-badge-2" class="text-spice-600 text-3xl"></iconify-icon></div><div class="font-bold text-sm text-earth-900">Halal</div><div class="text-xs text-earth-400 mt-1">MUI Certified</div></div>
+                <div class="reveal bg-white rounded-2xl p-6 text-center border border-earth-100 card-hover shadow-sm col-span-2 md:col-span-1" style="transition-delay:.25s"><div class="w-16 h-16 mx-auto rounded-2xl bg-brand-50 flex items-center justify-center mb-4"><iconify-icon icon="lucide:globe-2" class="text-brand-600 text-3xl"></iconify-icon></div><div class="font-bold text-sm text-earth-900">GDPM</div><div class="text-xs text-earth-400 mt-1" data-id="cert-gdpm-sub" data-en="cert-gdpm-sub">Cara Budidaya Pangan</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section id="galeri" class="py-20 lg:py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="gal-label" data-en="gal-label">Galeri</span>
+                <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-4" data-id="gal-title" data-en="gal-title">Galeri Kami</h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-earth-500 max-w-2xl mx-auto" data-id="gal-subtitle" data-en="gal-subtitle">Dokumentasi proses pengolahan, pengemasan, dan pengiriman rempah-rempah berkualitas kami.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="gallery-item col-span-2 row-span-2 reveal" style="transition-delay:.05s"><img src="https://cahayapelitasurya.com/wp-content/uploads/Gudang-Rempah-PT-Cahaya-Pelita-Surya-1024x576.png" alt="Gudang Rempah" class="w-full h-full object-cover"></div>
+                <div class="gallery-item reveal" style="transition-delay:.1s"><img src="https://static.alinea.id/2020/06/25/79053/di-tengah-pandemi-ekspor-rempah-rempah-indonesia-meningkat-QZiPM3vmaH.jpg" alt="Proses Seleksi Kunyit" class="w-full h-48 md:h-full object-cover"></div>
+                <div class="gallery-item reveal" style="transition-delay:.15s"><img src="https://media.istockphoto.com/id/1206206753/id/foto/curcuma-longa-kunyit-rimpang.jpg?s=170667a&w=0&k=20&c=LI4lc2gXKJfxv3vcOed6bB_eQY1FsHoyNVSGDsdFChY=" alt="Kunyit" class="w-full h-48 md:h-full object-cover"></div>
+                <div class="gallery-item reveal" style="transition-delay:.2s"><img src="https://images.bisnis.com/posts/2025/03/26/1864748/bio-kontainer-2.jpg" alt="Kontainer Ekspor" class="w-full h-48 md:h-full object-cover"></div>
+                <div class="gallery-item reveal" style="transition-delay:.25s"><img src="https://www.nusabali.com/article_images/56328/rempah-rempah-indonesia-bidik-belanda-2019-07-26-144121_0.jpeg" alt="Rempah Indonesia" class="w-full h-48 md:h-full object-cover"></div>
+                <div class="gallery-item col-span-2 reveal" style="transition-delay:.3s"><img src="https://ljhimb.com/wp-content/uploads/2025/10/10777-10778-LAU-3-592x444.jpg" alt="Gudang Pengolahan" class="w-full h-48 md:h-56 object-cover"></div>
+                <div class="gallery-item reveal" style="transition-delay:.35s"><img src="https://suryakabar.com/wp-content/uploads/2025/12/bpom.jpg" alt="Quality Control" class="w-full h-48 md:h-full object-cover"></div>
+                <div class="gallery-item reveal" style="transition-delay:.4s"><img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1634025439/01gd86hawm6n5w363w6vmqxfan.jpg" alt="Produk Rempah" class="w-full h-48 md:h-full object-cover"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BLOG ========== -->
+    <section id="blog" class="py-20 lg:py-32 bg-earth-50 pattern-dots relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="blog-label" data-en="blog-label">Blog & Artikel</span>
+                <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-4" data-id="blog-title" data-en="blog-title">Informasi Terbaru</h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-earth-500 max-w-2xl mx-auto" data-id="blog-subtitle" data-en="blog-subtitle">Artikel, berita industri, dan tips seputar rempah-rempah Indonesia.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <article class="reveal bg-white rounded-2xl overflow-hidden border border-earth-100 card-hover shadow-sm" style="transition-delay:.05s">
+                    <div class="relative overflow-hidden"><img src="https://images.bisnis.com/posts/2025/03/26/1864748/bio-kontainer-2.jpg" alt="Export Jahe" class="w-full h-52 object-cover product-img"><div class="absolute top-4 left-4 bg-brand-600 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1.5 rounded-full" data-id="blog-cat1" data-en="blog-cat1">Ekspor</div></div>
+                    <div class="p-6"><div class="text-xs text-earth-400 mb-3">15 Januari 2026</div><h3 class="font-bold text-earth-900 mb-2 leading-snug" data-id="blog-1-title" data-en="blog-1-title">Tren Ekspor Jahe Indonesia 2026: Peluang & Tantangan</h3><p class="text-sm text-earth-500 leading-relaxed mb-4" data-id="blog-1-desc" data-en="blog-1-desc">Analisis mendalam tentang perkembangan pasar jahe Indonesia di kancah internasional dan strategi untuk meningkatkan daya saing.</p><a href="#" class="text-brand-600 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all"><span data-id="blog-read" data-en="blog-read">Baca Selengkapnya</span><iconify-icon icon="lucide:arrow-right" class="text-sm"></iconify-icon></a></div>
+                </article>
+                <article class="reveal bg-white rounded-2xl overflow-hidden border border-earth-100 card-hover shadow-sm" style="transition-delay:.1s">
+                    <div class="relative overflow-hidden"><img src="https://i.herbalreality.com/wp-content/uploads/2021/10/21124643/Turmeric-bowl-spoon-fresh-root-powder-1200x800-1.jpg" alt="Manfaat Kunyit" class="w-full h-52 object-cover product-img"><div class="absolute top-4 left-4 bg-spice-600 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1.5 rounded-full" data-id="blog-cat2" data-en="blog-cat2">Kesehatan</div></div>
+                    <div class="p-6"><div class="text-xs text-earth-400 mb-3">8 Januari 2026</div><h3 class="font-bold text-earth-900 mb-2 leading-snug" data-id="blog-2-title" data-en="blog-2-title">Manfaat Kunyit untuk Industri Makanan & Farmasi</h3><p class="text-sm text-earth-500 leading-relaxed mb-4" data-id="blog-2-desc" data-en="blog-2-desc">Eksplorasi kurkumin dan senyawa aktif kunyit yang semakin diminati industri kesehatan global.</p><a href="#" class="text-brand-600 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all"><span data-id="blog-read" data-en="blog-read">Baca Selengkapnya</span><iconify-icon icon="lucide:arrow-right" class="text-sm"></iconify-icon></a></div>
+                </article>
+                <article class="reveal bg-white rounded-2xl overflow-hidden border border-earth-100 card-hover shadow-sm" style="transition-delay:.15s">
+                    <div class="relative overflow-hidden"><img src="https://starexpressindonesia.com/wp-content/uploads/2022/11/bisnis-ekspor-rempah.jpg" alt="Panduan Rempah" class="w-full h-52 object-cover product-img"><div class="absolute top-4 left-4 bg-earth-700 text-white text-[10px] font-bold tracking-wider uppercase px-3 py-1.5 rounded-full" data-id="blog-cat3" data-en="blog-cat3">Panduan</div></div>
+                    <div class="p-6"><div class="text-xs text-earth-400 mb-3">2 Januari 2026</div><h3 class="font-bold text-earth-900 mb-2 leading-snug" data-id="blog-3-title" data-en="blog-3-title">Panduan Memilih Rempah Berkualitas Ekspor</h3><p class="text-sm text-earth-500 leading-relaxed mb-4" data-id="blog-3-desc" data-en="blog-3-desc">Tips dan kriteria penting dalam menyeleksi rempah yang memenuhi standar kualitas ekspor internasional.</p><a href="#" class="text-brand-600 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all"><span data-id="blog-read" data-en="blog-read">Baca Selengkapnya</span><iconify-icon icon="lucide:arrow-right" class="text-sm"></iconify-icon></a></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="py-20 lg:py-28 relative overflow-hidden">
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="absolute inset-0 opacity-20"><img src="https://www.nusabali.com/article_images/56328/rempah-rempah-indonesia-bidik-belanda-2019-07-26-144121_0.jpeg" alt="" class="w-full h-full object-cover"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-brand-400/50 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-spice-400/50 to-transparent"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+            <iconify-icon icon="lucide:sparkles" class="text-brand-400 text-4xl mb-6"></iconify-icon>
+            <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-white mb-6 leading-tight" data-id="cta-title" data-en="cta-title">Siap Menjadi Mitra Rempah Anda</h2>
+            <p class="text-white/50 text-lg mb-10 max-w-2xl mx-auto" data-id="cta-desc" data-en="cta-desc">Hubungi kami untuk mendapatkan penawaran terbaik. Kami siap melayani kebutuhan rempah Anda dalam jumlah besar dengan kualitas terjamin.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="openQuotationModal()" class="btn-primary text-white text-sm font-bold tracking-wider uppercase px-8 py-4 rounded-full inline-flex items-center gap-2"><iconify-icon icon="lucide:file-text"></iconify-icon><span data-id="hero-cta2" data-en="hero-cta2">Minta Penawaran</span></button>
+                <a href="https://wa.me/628112745007" target="_blank" class="bg-[#25D366] hover:bg-[#20bd5a] text-white text-sm font-bold tracking-wider uppercase px-8 py-4 rounded-full inline-flex items-center gap-2 transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-[#25D366]/30"><iconify-icon icon="lucide:message-circle"></iconify-icon>WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="kontak" class="py-20 lg:py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-brand-600 text-xs font-bold tracking-[0.2em] uppercase" data-id="contact-label" data-en="contact-label">Kontak</span>
+                <h2 class="font-serif text-3xl lg:text-4xl xl:text-5xl font-bold text-earth-900 mt-3 mb-4" data-id="contact-title" data-en="contact-title">Hubungi Kami</h2>
+                <div class="section-divider mx-auto mb-6"></div>
+                <p class="text-earth-500 max-w-2xl mx-auto" data-id="contact-desc" data-en="contact-desc">PT Karisma Megah Mandiri siap melayani kebutuhan rempah-rempah lokal dan ekspor Anda.</p>
+            </div>
+            <div class="grid lg:grid-cols-5 gap-8 lg:gap-12">
+                <div class="lg:col-span-2 reveal-left">
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:map-pin" class="text-brand-600 text-xl"></iconify-icon></div><div><div class="font-semibold text-earth-900 text-sm mb-1" data-id="contact-address-label" data-en="contact-address-label">Alamat</div><div class="text-sm text-earth-500 leading-relaxed">Kawasan Industri Candi Blok 16 No. 3<br>Semarang, Jawa Tengah, Indonesia 50165</div></div></div>
+                        <div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-spice-50 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:phone" class="text-spice-600 text-xl"></iconify-icon></div><div><div class="font-semibold text-earth-900 text-sm mb-1" data-id="contact-phone-label" data-en="contact-phone-label">Telepon</div><div class="text-sm text-earth-500">Bapak Dwi: +62 811 2745 007</div><div class="text-sm text-earth-500">Ibu Ratna: +62 811 2745 009</div></div></div>
+                        <div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:mail" class="text-brand-600 text-xl"></iconify-icon></div><div><div class="font-semibold text-earth-900 text-sm mb-1">Email</div><div class="text-sm text-earth-500">info@karismamegahmandiri.com</div><div class="text-sm text-earth-500">export@karismamegahmandiri.com</div></div></div>
+                        <div class="flex items-start gap-4"><div class="w-12 h-12 rounded-xl bg-spice-50 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:clock" class="text-spice-600 text-xl"></iconify-icon></div><div><div class="font-semibold text-earth-900 text-sm mb-1" data-id="contact-hours-label" data-en="contact-hours-label">Jam Operasional</div><div class="text-sm text-earth-500" data-id="contact-hours" data-en="contact-hours">Senin - Jumat: 08:00 - 17:00 WIB</div><div class="text-sm text-earth-500" data-id="contact-hours2" data-en="contact-hours2">Sabtu: 08:00 - 12:00 WIB</div></div></div>
+                    </div>
+                    <div class="mt-8">
+                        <div class="text-sm font-semibold text-earth-900 mb-3" data-id="contact-social" data-en="contact-social">Ikuti Kami</div>
+                        <div class="flex gap-3">
+                            <a href="#" class="w-10 h-10 rounded-xl bg-earth-50 flex items-center justify-center text-earth-500 hover:bg-brand-50 hover:text-brand-600 transition-all"><iconify-icon icon="lucide:instagram" class="text-lg"></iconify-icon></a>
+                            <a href="#" class="w-10 h-10 rounded-xl bg-earth-50 flex items-center justify-center text-earth-500 hover:bg-brand-50 hover:text-brand-600 transition-all"><iconify-icon icon="lucide:facebook" class="text-lg"></iconify-icon></a>
+                            <a href="#" class="w-10 h-10 rounded-xl bg-earth-50 flex items-center justify-center text-earth-500 hover:bg-brand-50 hover:text-brand-600 transition-all"><iconify-icon icon="lucide:linkedin" class="text-lg"></iconify-icon></a>
+                            <a href="#" class="w-10 h-10 rounded-xl bg-earth-50 flex items-center justify-center text-earth-500 hover:bg-brand-50 hover:text-brand-600 transition-all"><iconify-icon icon="lucide:youtube" class="text-lg"></iconify-icon></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-3 reveal-right">
+                    <form id="contactForm" class="bg-earth-50 rounded-2xl p-6 lg:p-8 border border-earth-100">
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div><label class="block text-xs font-semibold text-earth-600 mb-2" data-id="form-name" data-en="form-name">Nama Lengkap</label><input type="text" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div>
+                            <div><label class="block text-xs font-semibold text-earth-600 mb-2" data-id="form-company" data-en="form-company">Nama Perusahaan</label><input type="text" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div><label class="block text-xs font-semibold text-earth-600 mb-2" data-id="form-email" data-en="form-email">Email</label><input type="email" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div>
+                            <div><label class="block text-xs font-semibold text-earth-600 mb-2" data-id="form-whatsapp" data-en="form-whatsapp">Nomor WhatsApp</label><input type="tel" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div>
+                        </div>
+                        <div class="mb-4"><label class="block text-xs font-semibold text-earth-600 mb-2" data-id="form-subject" data-en="form-subject">Subjek</label><input type="text" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div>
+                        <div class="mb-6"><label class="block text-xs font-semibold text-earth-600 mb-2" data-id="form-message" data-en="form-message">Pesan</label><textarea rows="4" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all resize-none"></textarea></div>
+                        <button type="submit" class="w-full btn-primary text-white text-sm font-bold tracking-wider uppercase px-6 py-3.5 rounded-xl flex items-center justify-center gap-2"><iconify-icon icon="lucide:send"></iconify-icon><span data-id="form-send" data-en="form-send">Kirim Pesan</span></button>
+                    </form>
+                </div>
+            </div>
+            <div class="mt-12 rounded-2xl overflow-hidden border border-earth-100 shadow-sm reveal">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.1!2d110.4187!3d-6.9667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708b4e3c0e3b3d%3A0x3c0e3c0e3c0e3c0e!2sKawasan%20Industri%20Candi%2C%20Semarang!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-earth-900 text-white pt-16 pb-8 relative">
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-brand-500/30 to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 lg:gap-12 mb-12">
+                <div class="col-span-2 md:col-span-4 lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4"><div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center"><iconify-icon icon="lucide:leaf" class="text-white text-xl"></iconify-icon></div><div><span class="block font-bold text-lg">KARISMA</span><span class="block text-[9px] tracking-[0.15em] text-white/40 uppercase">Megah Mandiri</span></div></div>
+                    <p class="text-sm text-white/40 leading-relaxed mb-6 max-w-sm" data-id="footer-desc" data-en="footer-desc">Supplier dan eksportir rempah-rempah Indonesia berkualitas premium berbasis di Semarang. Melayani kebutuhan lokal dan pasar internasional.</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-white/40 hover:bg-brand-600 hover:text-white transition-all"><iconify-icon icon="lucide:instagram" class="text-sm"></iconify-icon></a>
+                        <a href="#" class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-white/40 hover:bg-brand-600 hover:text-white transition-all"><iconify-icon icon="lucide:facebook" class="text-sm"></iconify-icon></a>
+                        <a href="#" class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-white/40 hover:bg-brand-600 hover:text-white transition-all"><iconify-icon icon="lucide:linkedin" class="text-sm"></iconify-icon></a>
+                        <a href="#" class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-white/40 hover:bg-brand-600 hover:text-white transition-all"><iconify-icon icon="lucide:youtube" class="text-sm"></iconify-icon></a>
+                    </div>
+                </div>
+                <div><h4 class="font-semibold text-sm text-white mb-4" data-id="footer-links" data-en="footer-links">Tautan Cepat</h4><ul class="space-y-2.5"><li><a href="#beranda" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="nav-home" data-en="nav-home">Beranda</a></li><li><a href="#tentang" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="nav-about" data-en="nav-about">Tentang Kami</a></li><li><a href="#produk" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="nav-products" data-en="nav-products">Produk</a></li><li><a href="#ekspor" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="nav-export" data-en="nav-export">Layanan Ekspor</a></li><li><a href="#blog" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="nav-blog" data-en="nav-blog">Blog</a></li></ul></div>
+                <div><h4 class="font-semibold text-sm text-white mb-4" data-id="footer-products" data-en="footer-products">Produk</h4><ul class="space-y-2.5"><li><a href="#produk" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="fp-jahe" data-en="fp-jahe">Jahe</a></li><li><a href="#produk" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="fp-kunyit" data-en="fp-kunyit">Kunyit</a></li><li><a href="#produk" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="fp-kencur" data-en="fp-kencur">Kencur</a></li><li><a href="#produk" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="fp-laos" data-en="fp-laos">Laos</a></li><li><a href="#produk" class="text-sm text-white/40 hover:text-brand-400 transition-colors" data-id="fp-lada" data-en="fp-lada">Lada</a></li></ul></div>
+                <div><h4 class="font-semibold text-sm text-white mb-4" data-id="nav-contact" data-en="nav-contact">Kontak</h4><ul class="space-y-2.5"><li class="text-sm text-white/40">info@karismamegahmandiri.com</li><li class="text-sm text-white/400 font-medium">Bapak Dwi</li><li class="text-sm text-white/40">+62 811 2745 007</li><li class="text-sm text-white/400 font-medium mt-2">Ibu Ratna</li><li class="text-sm text-white/40">+62 811 2745 009</li><li class="text-sm text-white/40 leading-relaxed mt-2">Kawasan Industri Candi<br>Blok 16 No. 3, Semarang</li></ul></div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-white/30">&copy; 2026 PT Karisma Megah Mandiri. All rights reserved.</p>
+                <div class="flex gap-6"><a href="#" class="text-xs text-white/30 hover:text-white/60 transition-colors">Privacy Policy</a><a href="#" class="text-xs text-white/30 hover:text-white/60 transition-colors">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== QUOTATION MODAL ========== -->
+    <div id="quotationModal" class="modal-overlay fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+        <div class="modal-content bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6 lg:p-8">
+                <div class="flex items-center justify-between mb-6">
+                    <div><h3 class="font-serif text-2xl font-bold text-earth-900" data-id="modal-quot-title" data-en="modal-quot-title">Permintaan Penawaran</h3><p class="text-sm text-earth-400 mt-1" data-id="modal-quot-sub" data-en="modal-quot-sub">Isi formulir di bawah untuk mendapatkan penawaran harga terbaik.</p></div>
+                    <button onclick="closeQuotationModal()" class="w-10 h-10 rounded-xl bg-earth-50 flex items-center justify-center text-earth-400 hover:bg-earth-100 hover:text-earth-600 transition-all"><iconify-icon icon="lucide:x" class="text-lg"></iconify-icon></button>
+                </div>
+                <form id="quotationForm" class="space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4"><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-name" data-en="form-name">Nama Lengkap <span class="text-red-500">*</span></label><input type="text" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-company" data-en="form-company">Nama Perusahaan</label><input type="text" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div></div>
+                    <div class="grid sm:grid-cols-2 gap-4"><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-country" data-en="form-country">Negara <span class="text-red-500">*</span></label><input type="text" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-email" data-en="form-email">Email <span class="text-red-500">*</span></label><input type="email" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div></div>
+                    <div class="grid sm:grid-cols-2 gap-4"><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-whatsapp" data-en="form-whatsapp">Nomor WhatsApp <span class="text-red-500">*</span></label><input type="tel" required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all" placeholder="+62..."></div><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-product" data-en="form-product">Produk yang Diminati <span class="text-red-500">*</span></label><select required class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"><option value="">-- Pilih Produk --</option><option value="red-ginger">Jahe Merah / Red Ginger</option><option value="elephant-ginger">Jahe Gajah / Elephant Ginger</option><option value="turmeric">Kunyit / Turmeric</option><option value="aromatic-ginger">Kencur / Aromatic Ginger</option><option value="galangal">Laos / Galangal</option><option value="java-turmeric">Temulawak / Java Turmeric</option><option value="black-turmeric">Temu Ireng / Black Turmeric</option><option value="cinnamon">Kayu Manis / Cinnamon</option><option value="cloves">Cengkeh / Cloves</option><option value="nutmeg">Pala / Nutmeg</option><option value="cardamom">Kapulaga / Cardamom</option><option value="black-pepper">Lada Hitam / Black Pepper</option><option value="white-pepper">Lada Putih / White Pepper</option><option value="candlenut">Kemiri / Candlenut</option><option value="lemongrass">Serai Wangi / Lemongrass</option><option value="bay-leaves">Daun Salam Kering / Dried Bay Leaves</option><option value="kaffir-leaves">Daun Jeruk Kering / Dried Kaffir Lime Leaves</option></select></div></div>
+                    <div class="grid sm:grid-cols-2 gap-4"><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-quantity" data-en="form-quantity">Jumlah Pesanan</label><input type="text" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all" placeholder="contoh: 5 Ton"></div><div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-destination" data-en="form-destination">Negara Tujuan</label><input type="text" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all"></div></div>
+                    <div><label class="block text-xs font-semibold text-earth-600 mb-1.5" data-id="form-message" data-en="form-message">Pesan</label><textarea rows="3" class="w-full px-4 py-3 rounded-xl border border-earth-200 bg-earth-50/50 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition-all resize-none" placeholder="Tuliskan kebutuhan spesifik Anda..."></textarea></div>
+                    <button type="submit" class="w-full btn-primary text-white text-sm font-bold tracking-wider uppercase px-6 py-4 rounded-xl flex items-center justify-center gap-2"><iconify-icon icon="lucide:send"></iconify-icon><span data-id="form-submit-quot" data-en="form-submit-quot">Kirim Permintaan Penawaran</span></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== TOAST ========== -->
+    <div id="toast" class="toast fixed bottom-6 right-6 z-[70] bg-earth-900 text-white rounded-2xl shadow-2xl px-6 py-4 flex items-center gap-3 max-w-sm">
+        <div class="w-10 h-10 rounded-xl bg-brand-500/20 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:check-circle" class="text-brand-400 text-xl"></iconify-icon></div>
+        <div><div class="text-sm font-semibold" id="toastTitle">Berhasil!</div><div class="text-xs text-white/50" id="toastMessage">Pesan Anda telah terkirim.</div></div>
+        <button onclick="hideToast()" class="text-white/30 hover:text-white transition-colors ml-2"><iconify-icon icon="lucide:x" class="text-sm"></iconify-icon></button>
+    </div>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button id="backToTop" class="fixed bottom-6 left-6 z-50 w-12 h-12 rounded-full bg-brand-600 text-white shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-brand-700 hover:-translate-y-1 hover:shadow-xl"><iconify-icon icon="lucide:arrow-up" class="text-lg"></iconify-icon></button>
+
+    <!-- ========== FLOATING WHATSAPP ========== -->
+    <a href="https://wa.me/628112745007" target="_blank" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/30 flex items-center justify-center hover:scale-110 transition-transform" id="waFloat" style="display:none"><iconify-icon icon="lucide:message-circle" class="text-2xl"></iconify-icon></a>
+
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+    const translations={
+        id:{'logo-title':'KARISMA','logo-sub':'Megah Mandiri','nav-home':'Beranda','nav-about':'Tentang Kami','nav-products':'Produk','nav-export':'Layanan Ekspor','nav-quality':'Kontrol Kualitas','nav-cert':'Sertifikasi','nav-gallery':'Galeri','nav-blog':'Blog','nav-quotation':'Minta Penawaran','nav-contact':'Kontak','mobile-menu-title':'Menu','hero-badge':'Premium Spice Supplier · Semarang','hero-title':'Supplier dan Eksportir Rempah Indonesia Terpercaya','hero-subtitle':'PT Karisma Megah Mandiri menyediakan jahe, kunyit, kencur, laos, dan berbagai rempah berkualitas premium untuk kebutuhan industri lokal maupun pasar ekspor internasional.','hero-cta1':'Lihat Produk','hero-cta2':'Minta Penawaran','hero-cta3':'Hubungi Kami','hero-stat1':'Jenis Produk','hero-stat2':'Negara Tujuan','hero-stat3':'Ton/Tahun','hero-badge2':'Siap Kirim ke Seluruh Dunia','about-label':'Tentang Kami','about-title':'PT Karisma Megah Mandiri','about-loc-sub':'Kawasan Industri Candi','about-desc1':'PT Karisma Megah Mandiri adalah perusahaan pemasok dan eksportir rempah-rempah Indonesia yang berkomitmen menghadirkan produk pertanian berkualitas tinggi dengan standar internasional. Berbasis di Semarang, Jawa Tengah, kami memiliki akses strategis ke pusat-pusat produksi rempah terbaik di Indonesia.','about-desc2':'Kami bekerja sama dengan petani dan kelompok tani dari berbagai wilayah Indonesia untuk memastikan kualitas produk, pasokan berkelanjutan, dan harga yang kompetitif.','about-vision':'Visi','about-vision-text':'Menjadi perusahaan supplier rempah-rempah Indonesia yang terpercaya dan berdaya saing global.','about-mission':'Misi','about-m1':'• Menyediakan produk berkualitas ekspor','about-m2':'• Mendukung petani Indonesia','about-m3':'• Menjaga konsistensi pasokan','about-m4':'• Membangun jaringan perdagangan internasional','about-m5':'• Memberikan pelayanan profesional','prod-label':'Produk Kami','prod-title':'Produk Utama','prod-subtitle':'Rempah-rempah Indonesia berkualitas premium, dipilih langsung dari petani terbaik dengan standar pengolahan ekspor.','filter-all':'Semua','filter-ginger':'Jahe & Temulawak','filter-turmeric':'Kunyit & Kencur','filter-spice':'Rempah & Bumbu','filter-leaf':'Daun Kering','detail-origin':'Asal Produk','detail-grade':'Grade','detail-moisture':'Kadar Air','detail-packaging':'Kemasan','detail-moq':'Minimum Pemesanan','detail-stock':'Ketersediaan Stok','detail-price-note':'Catatan Harga','detail-price-text':'Harga bersifat negotiable berdasarkan volume dan tujuan pengiriman. Hubungi kami untuk penawaran terbaik.','export-label':'Layanan Ekspor','export-title':'Pengiriman Internasional','export-desc':'Kami melayani pengiriman internasional dengan berbagai skema perdagangan yang fleksibel sesuai kebutuhan buyer.','export-docs-title':'Dokumen Ekspor','doc-phyto':'Sertifikat Fitosanitari','doc-fumi':'Sertifikat Fumigasi','export-cta':'Minta Penawaran Ekspor','qc-label':'Kontrol Kualitas','qc-title':'Standar Kualitas Ketat','qc-subtitle':'Setiap produk melewati proses kontrol kualitas yang ketat untuk memastikan hanya produk terbaik yang sampai ke tangan pelanggan.','qc-1-title':'Pemeriksaan Laboratorium','qc-1-desc':'Pengujian kadar air, kadar abu, dan kontaminan mikroba di laboratorium terakreditasi.','qc-2-title':'Sorting & Grading','qc-2-desc':'Pemilihan dan pengklasifikasian produk berdasarkan ukuran, warna, dan kualitas.','qc-3-title':'Pengeringan Terkontrol','qc-3-desc':'Proses pengeringan dengan suhu terkontrol untuk menjaga kandungan minyak atsiri.','qc-4-title':'Pengemasan Higienis','qc-4-desc':'Kemasan food-grade yang aman dan sesuai standar ekspor internasional.','qc-5-title':'Traceability','qc-5-desc':'Sistem pelacakan dari hulu ke hilir untuk menjamin asal-usul produk.','qc-6-title':'Inspeksi Pre-Shipment','qc-6-desc':'Pemeriksaan akhir sebelum pengiriman untuk memastikan kesesuaian pesanan.','cert-label':'Sertifikasi','cert-title':'Sertifikat & Standar','cert-subtitle':'Produk kami tersertifikasi dan memenuhi standar nasional maupun internasional untuk menjamin keamanan dan kualitas.','cert-organic-sub':'Sertifikasi Organik','cert-gdpm-sub':'Cara Budidaya Pangan','gal-label':'Galeri','gal-title':'Galeri Kami','gal-subtitle':'Dokumentasi proses pengolahan, pengemasan, dan pengiriman rempah-rempah berkualitas kami.','blog-label':'Blog & Artikel','blog-title':'Informasi Terbaru','blog-subtitle':'Artikel, berita industri, dan tips seputar rempah-rempah Indonesia.','blog-cat1':'Ekspor','blog-cat2':'Kesehatan','blog-cat3':'Panduan','blog-read':'Baca Selengkapnya','blog-1-title':'Tren Ekspor Jahe Indonesia 2026: Peluang & Tantangan','blog-1-desc':'Analisis mendalam tentang perkembangan pasar jahe Indonesia di kancah internasional dan strategi untuk meningkatkan daya saing.','blog-2-title':'Manfaat Kunyit untuk Industri Makanan & Farmasi','blog-2-desc':'Eksplorasi kurkumin dan senyawa aktif kunyit yang semakin diminati industri kesehatan global.','blog-3-title':'Panduan Memilih Rempah Berkualitas Ekspor','blog-3-desc':'Tips dan kriteria penting dalam menyeleksi rempah yang memenuhi standar kualitas ekspor internasional.','cta-title':'Siap Menjadi Mitra Rempah Anda','cta-desc':'Hubungi kami untuk mendapatkan penawaran terbaik. Kami siap melayani kebutuhan rempah Anda dalam jumlah besar dengan kualitas terjamin.','contact-label':'Kontak','contact-title':'Hubungi Kami','contact-desc':'PT Karisma Megah Mandiri siap melayani kebutuhan rempah-rempah lokal dan ekspor Anda.','contact-address-label':'Alamat','contact-phone-label':'Telepon','contact-hours-label':'Jam Operasional','contact-hours':'Senin - Jumat: 08:00 - 17:00 WIB','contact-hours2':'Sabtu: 08:00 - 12:00 WIB','contact-social':'Ikuti Kami','form-name':'Nama Lengkap','form-company':'Nama Perusahaan','form-email':'Email','form-whatsapp':'Nomor WhatsApp','form-subject':'Subjek','form-message':'Pesan','form-send':'Kirim Pesan','form-country':'Negara','form-product':'Produk yang Diminati','form-quantity':'Jumlah Pesanan','form-destination':'Negara Tujuan','form-submit-quot':'Kirim Permintaan Penawaran','modal-quot-title':'Permintaan Penawaran','modal-quot-sub':'Isi formulir di bawah untuk mendapatkan penawaran harga terbaik.','footer-desc':'Supplier dan eksportir rempah-rempah Indonesia berkualitas premium berbasis di Semarang. Melayani kebutuhan lokal dan pasar internasional.','footer-links':'Tautan Cepat','footer-products':'Produk','fp-jahe':'Jahe','fp-kunyit':'Kunyit','fp-kencur':'Kencur','fp-laos':'Laos','fp-lada':'Lada','stock-available':'Tersedia','stock-limited':'Stok Terbatas','stock-out':'Habis','toast-quot-title':'Permintaan Terkirim!','toast-quot-msg':'Tim kami akan menghubungi Anda dalam 1x24 jam.','toast-contact-title':'Pesan Terkirim!','toast-contact-msg':'Terima kasih, kami akan segera merespon.'},
+        en:{'logo-title':'KARISMA','logo-sub':'Megah Mandiri','nav-home':'Home','nav-about':'About Us','nav-products':'Products','nav-export':'Export Services','nav-quality':'Quality Control','nav-cert':'Certifications','nav-gallery':'Gallery','nav-blog':'Blog','nav-quotation':'Request Quotation','nav-contact':'Contact','mobile-menu-title':'Menu','hero-badge':'Premium Spice Supplier · Semarang','hero-title':'Trusted Indonesian Spice Supplier and Exporter','hero-subtitle':'PT Karisma Megah Mandiri supplies premium-quality ginger, turmeric, galangal, aromatic ginger, and other Indonesian spices for local industries and international markets.','hero-cta1':'View Products','hero-cta2':'Request Quotation','hero-cta3':'Contact Us','hero-stat1':'Product Types','hero-stat2':'Destination Countries','hero-stat3':'Tons/Year','hero-badge2':'Ready to Ship Worldwide','about-label':'About Us','about-title':'PT Karisma Megah Mandiri','about-loc-sub':'Candi Industrial Estate','about-desc1':'PT Karisma Megah Mandiri is an Indonesian spice supplier and exporter committed to delivering high-quality agricultural products that meet international standards. Based in Semarang, Central Java, we have strategic access to Indonesia\'s best spice production centers.','about-desc2':'We collaborate directly with farmers and agricultural cooperatives across Indonesia to ensure product quality, sustainable supply, and competitive pricing.','about-vision':'Vision','about-vision-text':'To become a trusted Indonesian spice supplier with global competitiveness.','about-mission':'Mission','about-m1':'• Deliver export-quality products','about-m2':'• Support Indonesian farmers','about-m3':'• Maintain reliable supply chains','about-m4':'• Expand international trade networks','about-m5':'• Provide professional customer service','prod-label':'Our Products','prod-title':'Main Products','prod-subtitle':'Premium Indonesian spices, carefully selected from the best farmers with export-grade processing standards.','filter-all':'All','filter-ginger':'Ginger & Java Turmeric','filter-turmeric':'Turmeric & Aromatic Ginger','filter-spice':'Spices & Seasonings','filter-leaf':'Dried Leaves','detail-origin':'Origin','detail-grade':'Grade','detail-moisture':'Moisture Content','detail-packaging':'Packaging','detail-moq':'Minimum Order Quantity','detail-stock':'Stock Availability','detail-price-note':'Price Note','detail-price-text':'Prices are negotiable based on volume and destination. Contact us for the best quotation.','export-label':'Export Services','export-title':'International Shipping','export-desc':'We provide international shipping services under various flexible trade terms to meet buyer requirements.','export-docs-title':'Export Documents','doc-phyto':'Phytosanitary Certificate','doc-fumi':'Fumigation Certificate','export-cta':'Request Export Quotation','qc-label':'Quality Control','qc-title':'Strict Quality Standards','qc-subtitle':'Every product goes through a rigorous quality control process to ensure only the best reaches our customers.','qc-1-title':'Laboratory Testing','qc-1-desc':'Testing moisture content, ash content, and microbial contaminants in accredited laboratories.','qc-2-title':'Sorting & Grading','qc-2-desc':'Selection and classification of products based on size, color, and quality.','qc-3-title':'Controlled Drying','qc-3-desc':'Drying process with controlled temperature to preserve essential oil content.','qc-4-title':'Hygienic Packaging','qc-4-desc':'Food-grade packaging that is safe and meets international export standards.','qc-5-title':'Traceability','qc-5-desc':'Upstream to downstream tracking system to guarantee product origin.','qc-6-title':'Pre-Shipment Inspection','qc-6-desc':'Final inspection before shipping to ensure order conformity.','cert-label':'Certifications','cert-title':'Certificates & Standards','cert-subtitle':'Our products are certified and meet national and international standards to ensure safety and quality.','cert-organic-sub':'Organic Certified','cert-gdpm-sub':'Good Agricultural Practices','gal-label':'Gallery','gal-title':'Our Gallery','gal-subtitle':'Documentation of our premium spice processing, packaging, and shipping processes.','blog-label':'Blog & Articles','blog-title':'Latest Information','blog-subtitle':'Articles, industry news, and tips about Indonesian spices.','blog-cat1':'Export','blog-cat2':'Health','blog-cat3':'Guide','blog-read':'Read More','blog-1-title':'Indonesian Ginger Export Trends 2026: Opportunities & Challenges','blog-1-desc':'In-depth analysis of Indonesian ginger market developments in the international arena and strategies to increase competitiveness.','blog-2-title':'Turmeric Benefits for Food & Pharmaceutical Industries','blog-2-desc':'Exploration of curcumin and active compounds in turmeric increasingly sought by the global health industry.','blog-3-title':'Guide to Choosing Export-Quality Spices','blog-3-desc':'Important tips and criteria in selecting spices that meet international export quality standards.','cta-title':'Ready to Be Your Spice Partner','cta-desc':'Contact us to get the best quotation. We are ready to serve your spice needs in large quantities with guaranteed quality.','contact-label':'Contact','contact-title':'Contact Us','contact-desc':'PT Karisma Megah Mandiri is ready to support your local and international spice requirements.','contact-address-label':'Address','contact-phone-label':'Phone','contact-hours-label':'Operating Hours','contact-hours':'Monday - Friday: 08:00 - 17:00 WIB','contact-hours2':'Saturday: 08:00 - 12:00 WIB','contact-social':'Follow Us','form-name':'Full Name','form-company':'Company Name','form-email':'Email Address','form-whatsapp':'WhatsApp Number','form-subject':'Subject','form-message':'Message','form-send':'Send Message','form-country':'Country','form-product':'Interested Product','form-quantity':'Order Quantity','form-destination':'Destination Country','form-submit-quot':'Submit Request','modal-quot-title':'Request Quotation','modal-quot-sub':'Fill in the form below to get the best price quotation.','footer-desc':'Premium Indonesian spice supplier and exporter based in Semarang. Serving local and international market needs.','footer-links':'Quick Links','footer-products':'Products','fp-jahe':'Ginger','fp-kunyit':'Turmeric','fp-kencur':'Aromatic Ginger','fp-laos':'Galangal','fp-lada':'Pepper','stock-available':'Available','stock-limited':'Limited Stock','stock-out':'Out of Stock','toast-quot-title':'Request Sent!','toast-quot-msg':'Our team will contact you within 24 hours.','toast-contact-title':'Message Sent!','toast-contact-msg':'Thank you, we will respond shortly.'}
+    };
+
+    const products=[
+        {id:'red-ginger',cat:'ginger',img:'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijs6clWTT_pqF8PwWgTw1f60yI4mphyVEjzwdTKeUVhqIkh1FjxHFTM3z1kSKuIIYcOh7egFnHSYGBFSufUY6qMQ-T1Jllx-TTLDMcEoDkiDEQkBNHxMs1UlpeVVXbEj6MjmXfHKdkOXE2xF-gsaKHw-IYl_mdVoz7S0hYMzfPXGtjCoEFRVpBFJbu4NI/s1200/jahe-merah.jpg',stock:'available',idName:'Jahe Merah',enName:'Red Ginger',latin:'Zingiber officinale var. rubrum',origin:'Jawa Barat, Jawa Tengah',grade:'Grade A',moisture:'≤ 12%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Jahe merah berkualitas tinggi dengan kandungan oleoresin tinggi, cocok untuk industri farmasi dan minuman kesehatan.',desc_en:'High-quality red ginger with high oleoresin content, suitable for pharmaceutical and health beverage industries.'},
+        {id:'elephant-ginger',cat:'ginger',img:'https://www.asterra.id/wp-content/uploads/2024/07/jahe.jpg',stock:'available',idName:'Jahe Gajah',enName:'Elephant Ginger',latin:'Zingiber officinale var. officinale',origin:'Jawa Timur, Sumatera',grade:'Grade A',moisture:'≤ 13%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Jahe gajah berukuran besar dengan serat halus, ideal untuk industri makanan dan bumbu masakan.',desc_en:'Large-sized elephant ginger with fine fibers, ideal for food industry and cooking spices.'},
+        {id:'turmeric',cat:'turmeric',img:'https://media.istockphoto.com/id/1206206753/id/foto/curcuma-longa-kunyit-rimpang.jpg?s=170667a&w=0&k=20&c=LI4lc2gXKJfxv3vcOed6bB_eQY1FsHoyNVSGDsdFChY=',stock:'available',idName:'Kunyit',enName:'Turmeric',latin:'Curcuma longa',origin:'Jawa Tengah, Sulawesi',grade:'Grade A',moisture:'≤ 10%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Kunyit kering dengan kandungan kurkumin tinggi, banyak digunakan industri makanan, kosmetik, dan farmasi.',desc_en:'Dried turmeric with high curcumin content, widely used in food, cosmetics, and pharmaceutical industries.'},
+        {id:'aromatic-ginger',cat:'turmeric',img:'https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/MTA-138100438/hasilsumberalam_hasilsumberalam_bumbu_dapur_kencur_kaempferia_galanga_1-10_kg_100_gr_full06_fyw2exiu.jpg',stock:'limited',idName:'Kencur',enName:'Aromatic Ginger',latin:'Kaempferia galanga',origin:'Jawa Barat, Jawa Timur',grade:'Grade A',moisture:'≤ 14%',packaging:'25 kg sack',moq:'500 kg',desc_id:'Kencur kering dengan aroma khas yang kuat, digunakan untuk industri jamu, makanan, dan minuman tradisional.',desc_en:'Dried aromatic ginger with strong distinctive aroma, used for herbal, food, and traditional beverage industries.'},
+        {id:'galangal',cat:'turmeric',img:'https://img.lazcdn.com/g/p/27773f9dfc25524947ef8a4f4513c74c.jpg_960x960q80.jpg_.webp',stock:'available',idName:'Laos / Lengkuas',enName:'Galangal',latin:'Alpinia galanga',origin:'Jawa Barat, Sumatera Barat',grade:'Grade A',moisture:'≤ 12%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Laos kering berkualitas ekspor, cocok untuk industri bumbu masakan dan makanan olahan.',desc_en:'Export-quality dried galangal, suitable for seasoning and processed food industries.'},
+        {id:'java-turmeric',cat:'ginger',img:'https://umsu.ac.id/health/wp-content/uploads/2024/01/Dikenal-Obat-Herbal-Ini-Manfaat-Temulawak-Untuk-Kesehatan-Tubuh.jpg',stock:'available',idName:'Temulawak',enName:'Java Turmeric',latin:'Curcuma xanthorrhiza',origin:'Jawa Tengah, Jawa Timur',grade:'Grade A',moisture:'≤ 12%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Temulawak dengan kandungan xanthorrhizol tinggi, bahan utama industri jamu dan farmasi.',desc_en:'Java turmeric with high xanthorrhizol content, main ingredient for herbal and pharmaceutical industries.'},
+        {id:'black-turmeric',cat:'ginger',img:'https://omtogabanyuanyar.wordpress.com/wp-content/uploads/2022/08/307f0f90218148f15198d4717b6d171e.jpg?w=1024',stock:'limited',idName:'Temu Ireng',enName:'Black Turmeric',latin:'Curcuma aeruginosa',origin:'Jawa Barat',grade:'Grade A',moisture:'≤ 13%',packaging:'25 kg sack',moq:'200 kg',desc_id:'Temu ireng atau black turmeric, rempah langka dengan khasiat obat tinggi untuk industri herbal premium.',desc_en:'Black turmeric, a rare spice with high medicinal properties for premium herbal industries.'},
+        {id:'cinnamon',cat:'spice',img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0o06GLuhLQ9jEwPMblD5yuIYQOTzzDRwDUg&s',stock:'available',idName:'Kayu Manis',enName:'Cinnamon',latin:'Cinnamomum verum',origin:'Sumatera Barat, Kerinci',grade:'Grade A',moisture:'≤ 12%',packaging:'50 kg bale',moq:'500 kg',desc_id:'Kayu manis kering dari Sumatera dengan aroma kuat dan kandungan minyak atsiri tinggi.',desc_en:'Dried cinnamon from Sumatra with strong aroma and high essential oil content.'},
+        {id:'cloves',cat:'spice',img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8CskXzrqdCocFmab1SDYM5D-g2ekOvulSTA&s',stock:'available',idName:'Cengkeh',enName:'Cloves',latin:'Syzygium aromaticum',origin:'Maluku, Sulawesi Utara',grade:'Grade A',moisture:'≤ 12%',packaging:'50 kg / 25 kg sack',moq:'500 kg',desc_id:'Cengkeh kering pilihan dari Maluku, dengan kadar minyak atsiri tinggi untuk industri rokok dan farmasi.',desc_en:'Premium dried cloves from Maluku, with high essential oil content for cigarette and pharmaceutical industries.'},
+        {id:'nutmeg',cat:'spice',img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFqZvgv9CS4pxHot3pm8CN13NSMX8jHhWCfQ&s',stock:'available',idName:'Pala',enName:'Nutmeg',latin:'Myristica fragrans',origin:'Maluku, Aceh',grade:'Grade A',moisture:'≤ 10%',packaging:'50 kg / 25 kg sack',moq:'500 kg',desc_id:'Pala utuh dan pala pecah dari Maluku, untuk industri makanan, minuman, dan farmasi.',desc_en:'Whole and broken nutmeg from Maluku, for food, beverage, and pharmaceutical industries.'},
+        {id:'cardamom',cat:'spice',img:'https://i0.wp.com/herbalanugrahalam.com/wp-content/uploads/2024/01/Biji-Kapulaga-1-jpg.webp?fit=700%2C525&ssl=1',stock:'limited',idName:'Kapulaga',enName:'Cardamom',latin:'Amomum compactum',origin:'Sumatera Barat',grade:'Grade A',moisture:'≤ 12%',packaging:'25 kg sack',moq:'200 kg',desc_id:'Kapulaga kering dengan aroma harum khas, digunakan untuk bumbu masakan, minuman, dan industri farmasi.',desc_en:'Dried cardamom with distinctive fragrant aroma, used for cooking spices, beverages, and pharmaceutical industries.'},
+        {id:'black-pepper',cat:'spice',img:'https://d1vbn70lmn1nqe.cloudfront.net/prod/wp-content/uploads/2022/08/05030207/jarang-diketahui-inilah-manfaat-lada-hitam-untuk-kesehatan-halodoc.jpg.webp',stock:'available',idName:'Lada Hitam',enName:'Black Pepper',latin:'Piper nigrum',origin:'Lampung, Bangka Belitung',grade:'Grade A',moisture:'≤ 13%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Lada hitam Lampung berkualitas ekspor dengan tingkat kepedasan dan aroma yang konsisten.',desc_en:'Export-quality Lampung black pepper with consistent pungency and aroma.'},
+        {id:'white-pepper',cat:'spice',img:'https://i0.wp.com/herbalanugrahalam.com/wp-content/uploads/2024/01/Biji-Lada-Putih-1-jpg.webp?fit=700%2C525&ssl=1',stock:'available',idName:'Lada Putih',enName:'White Pepper',latin:'Piper nigrum (white)',origin:'Bangka Belitung, Lampung',grade:'Grade A',moisture:'≤ 12%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Lada putih premium dari Bangka, dengan warna putih bersih dan rasa yang halus.',desc_en:'Premium white pepper from Bangka, with clean white color and smooth flavor.'},
+        {id:'candlenut',cat:'spice',img:'https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/Nunukan/o/1750647993381-2CE0A092-1FA6-4747-9BBB-E7208EE31E1C/4sj4b5qsmfvf4g8.jpeg',stock:'available',idName:'Kemiri',enName:'Candlenut',latin:'Aleurites moluccanus',origin:'Jawa, Sulawesi',grade:'Grade A',moisture:'≤ 8%',packaging:'50 kg / 25 kg sack',moq:'1 Ton',desc_id:'Kemiri kering berkualitas baik untuk industri makanan dan pengolahan minyak kemiri.',desc_en:'Good quality dried candlenut for food industry and candlenut oil processing.'},
+        {id:'lemongrass',cat:'spice',img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ40kqHTdjET6nd-zbd7jBxeWPVWkUXxkHiw&s',stock:'available',idName:'Serai Wangi',enName:'Lemongrass',latin:'Cymbopogon citratus',origin:'Jawa Barat, Jawa Tengah',grade:'Grade A',moisture:'≤ 12%',packaging:'25 kg bale',moq:'500 kg',desc_id:'Serai wangi kering dengan kandungan sitronella tinggi untuk industri minyak atsiri dan bumbu masakan.',desc_en:'Dried lemongrass with high citronella content for essential oil and seasoning industries.'},
+        {id:'bay-leaves',cat:'leaf',img:'https://r2media.ciputrahospital.com/2025/02/11072537/manfaat-daun-salam.jpeg',stock:'available',idName:'Daun Salam Kering',enName:'Dried Indonesian Bay Leaves',latin:'Syzygium polyanthum',origin:'Jawa Barat, Jawa Tengah',grade:'Grade A',moisture:'≤ 10%',packaging:'25 kg bale',moq:'200 kg',desc_id:'Daun salam kering pilihan untuk bumbu masakan Indonesia dan industri makanan olahan.',desc_en:'Selected dried bay leaves for Indonesian cooking spices and processed food industries.'},
+        {id:'kaffir-leaves',cat:'leaf',img:'https://unair.ac.id/wp-content/uploads/2023/10/Foto-KlikDokter.jpg',stock:'limited',idName:'Daun Jeruk Kering',enName:'Dried Kaffir Lime Leaves',latin:'Citrus hystrix',origin:'Jawa Barat, Jawa Tengah',grade:'Grade A',moisture:'≤ 10%',packaging:'10 kg box',moq:'100 kg',desc_id:'Daun jeruk purut kering dengan aroma segar terjaga, untuk industri kuliner dan bumbu.',desc_en:'Dried kaffir lime leaves with preserved fresh aroma, for culinary and seasoning industries.'}
+    ];
+
+    let currentLang='id',currentFilter='all';
+
+    function setLanguage(lang){
+        currentLang=lang;document.documentElement.lang=lang;
+        document.querySelectorAll('[data-id][data-en]').forEach(el=>{const k=el.getAttribute('data-id');if(translations[lang]&&translations[lang][k]&&el.tagName!=='INPUT'&&el.tagName!=='TEXTAREA'&&el.tagName!=='SELECT')el.textContent=translations[lang][k]});
+        document.getElementById('langLabel').textContent=lang==='id'?'EN':'ID';
+        document.title=lang==='id'?'PT Karisma Megah Mandiri - Supplier & Eksportir Rempah Indonesia | Semarang':'PT Karisma Megah Mandiri - Premium Indonesian Spice Supplier & Exporter | Semarang';
+        document.querySelector('meta[name="description"]').content=lang==='id'?'PT Karisma Megah Mandiri Semarang - Supplier jahe, kunyit, kencur, laos dan rempah Indonesia berkualitas premium untuk kebutuhan lokal dan ekspor internasional.':'PT Karisma Megah Mandiri Semarang - Trusted Indonesian spice supplier and exporter. Premium ginger, turmeric, galangal, and more for international markets.';
+        renderProducts(currentFilter);
+    }
+    document.getElementById('langToggle').addEventListener('click',()=>setLanguage(currentLang==='id'?'en':'id'));
+
+    function renderProducts(filter='all'){
+        currentFilter=filter;const grid=document.getElementById('productGrid');
+        const filtered=filter==='all'?products:products.filter(p=>p.cat===filter);
+        grid.innerHTML=filtered.map((p,i)=>{const name=currentLang==='id'?p.idName:p.enName;const sk='stock-'+p.stock;const st=translations[currentLang][sk]||p.stock;const sc=p.stock==='available'?'stock-available':p.stock==='limited'?'stock-limited':'stock-out';return`<div class="product-card bg-white rounded-2xl overflow-hidden border border-earth-100 cursor-pointer shadow-sm" onclick="openProductModal('${p.id}')" style="animation:slideUp .5s ${i*.05}s cubic-bezier(.16,1,.3,1) forwards;opacity:0"><div class="relative overflow-hidden"><img src="${p.img}" alt="${name}" class="product-img w-full h-40 sm:h-48 object-cover"><div class="absolute top-3 left-3 ${sc} px-2.5 py-1 rounded-full text-[10px] font-bold">${st}</div></div><div class="p-4"><h3 class="font-bold text-earth-900 text-sm leading-tight">${name}</h3><p class="latin-name mt-0.5">${p.latin}</p><p class="text-[11px] text-earth-400 mt-1">${p.origin}</p><div class="mt-3 flex items-center gap-1 text-brand-600 text-xs font-semibold"><span>${currentLang==='id'?'Lihat Detail':'View Details'}</span><iconify-icon icon="lucide:arrow-right" class="text-xs"></iconify-icon></div></div></div>`}).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn=>{btn.addEventListener('click',function(){document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active');renderProducts(this.dataset.filter)})});
+    function updateFilterStyles(){document.querySelectorAll('.filter-btn').forEach(btn=>{if(btn.classList.contains('active'))btn.style.cssText='background:linear-gradient(135deg,#16a34a,#15803d);color:#fff;box-shadow:0 4px 15px rgba(22,163,74,.3);border:none;';else btn.style.cssText='background:#fff;color:#5e5040;box-shadow:0 1px 3px rgba(0,0,0,.06);border:1px solid #e8e0d4;'})}
+    const filterObserver=new MutationObserver(updateFilterStyles);document.querySelectorAll('.filter-btn').forEach(btn=>filterObserver.observe(btn,{attributes:true,attributeFilter:['class']}));
+
+    function openProductModal(id){const p=products.find(x=>x.id===id);if(!p)return;document.getElementById('modalImg').src=p.img;document.getElementById('modalImg').alt=currentLang==='id'?p.idName:p.enName;document.getElementById('modalTitle').textContent=p.idName;document.getElementById('modalLatin').textContent=p.latin;document.getElementById('modalTitleEn').textContent=p.enName;document.getElementById('modalDesc').textContent=currentLang==='id'?p.desc_id:p.desc_en;document.getElementById('modalOrigin').textContent=p.origin;document.getElementById('modalGrade').textContent=p.grade;document.getElementById('modalMoisture').textContent=p.moisture;document.getElementById('modalPackaging').textContent=p.packaging;document.getElementById('modalMOQ').textContent=p.moq;const sk='stock-'+p.stock;const st=translations[currentLang][sk]||p.stock;const sc=p.stock==='available'?'stock-available':p.stock==='limited'?'stock-limited':'stock-out';const se=document.getElementById('modalStock');se.textContent=st;se.className=`absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold ${sc}`;const ste=document.getElementById('modalStockText');ste.textContent=st;ste.className=`text-sm font-semibold ${p.stock==='available'?'text-brand-700':p.stock==='limited'?'text-spice-700':'text-red-700'}`;document.getElementById('productModal').classList.add('open');document.body.style.overflow='hidden'}
+    function closeProductModal(){document.getElementById('productModal').classList.remove('open');document.body.style.overflow=''}
+    document.getElementById('productModal').addEventListener('click',function(e){if(e.target===this)closeProductModal()});
+
+    function openQuotationModal(){document.getElementById('quotationModal').classList.add('open');document.body.style.overflow='hidden'}
+    function closeQuotationModal(){document.getElementById('quotationModal').classList.remove('open');document.body.style.overflow=''}
+    document.getElementById('quotationModal').addEventListener('click',function(e){if(e.target===this)closeQuotationModal()});
+
+    function showToast(t,m){document.getElementById('toastTitle').textContent=t;document.getElementById('toastMessage').textContent=m;document.getElementById('toast').classList.add('show');setTimeout(hideToast,4000)}
+    function hideToast(){document.getElementById('toast').classList.remove('show')}
+
+    document.getElementById('quotationForm').addEventListener('submit',function(e){e.preventDefault();closeQuotationModal();showToast(translations[currentLang]['toast-quot-title'],translations[currentLang]['toast-quot-msg']);this.reset()});
+    document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();showToast(translations[currentLang]['toast-contact-title'],translations[currentLang]['toast-contact-msg']);this.reset()});
+
+    function openMobileMenu(){document.getElementById('mobileMenu').classList.add('open');document.getElementById('mobileOverlay').classList.remove('hidden');document.body.style.overflow='hidden'}
+    function closeMobileMenu(){document.getElementById('mobileMenu').classList.remove('open');document.getElementById('mobileOverlay').classList.add('hidden');document.body.style.overflow=''}
+    document.getElementById('menuToggle').addEventListener('click',openMobileMenu);
+    document.getElementById('menuClose').addEventListener('click',closeMobileMenu);
+    document.querySelectorAll('.mobile-nav-link').forEach(l=>l.addEventListener('click',closeMobileMenu));
+
+    const header=document.getElementById('header');
+    window.addEventListener('scroll',()=>{const s=window.scrollY;header.style.background=s>80?'rgba(40,34,28,.95)':'transparent';header.style.backdropFilter=s>80?'blur(16px)':'none';header.style.boxShadow=s>80?'0 4px 30px rgba(0,0,0,.15)':'none';const b=document.getElementById('backToTop');b.style.opacity=s>600?'1':'0';b.style.pointerEvents=s>600?'auto':'none';document.getElementById('waFloat').style.display=s>400?'flex':'none'});
+    document.getElementById('backToTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+    const rO=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting)en.target.classList.add('active')})},{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+    document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>rO.observe(el));
+
+    const cO=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting){const el=en.target,t=parseInt(el.dataset.target),d=2000,s=performance.now();function u(n){const p=Math.min((n-s)/d,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)))+'+';if(p<1)requestAnimationFrame(u)}requestAnimationFrame(u);cO.unobserve(el)}})},{threshold:.5});
+    document.querySelectorAll('.counter').forEach(el=>cO.observe(el));
+
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeProductModal();closeQuotationModal();closeMobileMenu()}});
+    renderProducts();updateFilterStyles();
+    </script>
+</body>
+</html>
